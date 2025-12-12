@@ -1,0 +1,98 @@
+body {font-family: Arial, Helvetica, sans-serif; margin: 0; font-weight: lighter;}
+.top {background-image: url(gwkbackground.jpg); background-size: cover; height: 90vh; opacity: 90%; z-index: -2;}
+.menu img {float: left; width:300px; padding-left: 90px;}
+.bghitam {background: #5487fd; height: 90vh; position: absolute; top:0; left: 0; right: 0; opacity: 50%; z-index: -3;}
+.menu ul{list-style: none;display: inline-flex; float: right; padding-right: 80px; padding-top: 20px; gap: 2rem;}
+.menu ul li{padding-right: 20px; }
+.menu ul li a {text-decoration: none; cursor: pointer; color: white; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; padding: 8px 0;transition: all;transition-duration: 300ms; border-bottom: 1px solid rgb(89, 183, 247);}
+.menu ul li a:hover { color: blue; border-bottom: 2px solid #2266f9;}
+.text {text-align: right; padding-right: 90px;padding-top: 230px; color: white; font-weight: lighter;}
+.text h1 {font-size: 40px; font-family: Times;}
+.text p {font-size: 25px;}
+.text span {border-radius: 50px; padding: 15px; }
+.text span a{text-decoration: none; color: white; border: 1px solid transparent; padding-top: 20px;}
+#jurusan { padding-top: 30px; text-align: center; }
+#jurusan h2 h3 p {font-weight: lighter; font-family: Georgia, 'Times New Roman', Times, serif; }
+#jurusan p {opacity: 70%;}
+.keahlian img {width: 300px; }
+.keahlian {padding-top: 50px;}
+.grid {display: grid; grid-template-columns: 1fr 1fr; width: 90%; margin: auto;  }
+.depan { opacity: 70%; padding-top: 50px; }
+.depan img {width: 100%; z-index: -3; height: 300px;}
+
+/* Penyesuaian untuk bagian Sejarah, Visi, Misi */
+.struktur {background-color: #abc9fc;padding-top: 50px; text-align: justify;}
+.struktur h1, .struktur h2, .struktur h3 { /* Menambahkan h3 agar konsisten */
+    font-weight: lighter; 
+    font-family: 'Times New Roman', Times, serif;
+    text-align: left; /* Mengatur kembali agar tidak terpengaruh p */
+    margin-left: 5%; /* Memberikan sedikit margin kiri */
+}
+.struktur p{
+    text-align: justify; /* Mengganti center ke justify untuk konten sejarah/jurusan */
+    width: 90%;
+    margin: 10px auto;
+    opacity: 80%; /* Sedikit meningkatkan opacity agar lebih jelas */
+}
+.struktur ul {
+    opacity: 80%; /* Sesuaikan opacity */
+    width: 90%;
+    margin: 10px auto 30px auto;
+    list-style-type: disc; /* Pastikan list menggunakan bullet */
+}
+.struktur ul li {
+    margin-bottom: 10px;
+}
+.struktur ul li h3 {
+    margin-top: 0;
+}
+.read-more-btn {background-color: #007BFF;color: #fff;border: none;padding: 10px 20px;font-size: 16px;cursor: pointer;border-radius: 5px;transition: background-color 0.3s ease;text-decoration: none;box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 1px 0 rgba(0, 0, 0, 0.19); padding: 20px;}
+.read-more-btn:hover {background-color: #0056b3;}
+
+
+/* Penyesuaian untuk bagian Guru */
+.organisasi-guru { /* Class baru untuk menghindari konflik */
+    background-color: #abc9fc;
+    padding-top: 50px; /* Jarak atas */
+    padding-bottom: 50px; /* Jarak bawah */
+    text-align: center;
+}
+.organisasi-guru h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: lighter;
+    margin-bottom: 30px;
+}
+.guru-card { /* Class baru untuk kartu guru */
+    text-align: center; 
+    font-weight: lighter; 
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.guru-card img {
+    width: 200px;
+    height: 200px; /* Menambahkan tinggi agar konsisten */
+    object-fit: cover; /* Memastikan gambar terpotong rapi */
+    border-radius: 50%; /* Membuat gambar profil menjadi bulat */
+    margin-bottom: 10px;
+}
+.guru-card h2 {
+    opacity: 80%; 
+    font-family: 'Times New Roman', Times, serif;
+    margin: 5px 0 0 0;
+}
+.guru-card p {opacity: 50%;} /* Dihapus di HTML tapi dipertahankan jika ingin ditambahkan */
+
+.grid2 {display: grid; grid-template-columns: repeat(4, 1fr); width: 80%; margin: auto; gap: 20px;} /* Mengganti ke 4 kolom */
+
+/* CSS yang tidak diubah */
+.subscribe {background: rgb(90, 176, 247); height: 100px; color: white; font-weight: lighter; text-align: center; opacity: 90%; padding-top: 20px; padding-bottom: 40px;box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 1px 0 rgba(0, 0, 0, 0.19); padding: 20px;}
+.subscribe a{ border: 1px solid transparent; background: red; color: white; text-decoration: none; padding: 10px; border-radius: 5px; }
+.berita{background-color: #abc9fc;text-align: center; padding-top: 50px;}
+.berita p{opacity: 50%; text-align: center;}
+.berita h1{font-family: 'Times New Roman', Times, serif;}
+.grid4 {display: grid; grid-template-columns: 1fr 1fr 1fr; width: 90%; margin: auto;}
+.grid3 p h2 {text-align: left;}
+.grid3 {box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 1px 0 rgba(0, 0, 0, 0.19); padding: 20px;}
+.grid3 a{ text-decoration: none; border: 1px solid transparent;padding: 10px; background:#1CAAE9; border-radius: 50px; color: white; }
+.kontak {height: 80vh; background-size: cover; width: 100%;}
+.des {width: 20%; padding-left: 120px; color: white; padding-top: 80px;}
